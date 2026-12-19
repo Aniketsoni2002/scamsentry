@@ -1,0 +1,22 @@
+{
+  "rule": "highest mean of public and twin validation AUC",
+  "validation_auc": {
+    "base_qwen3.5_2b": {
+      "public": 0.9486,
+      "twins": 0.7229,
+      "mean": 0.8357
+    },
+    "scamsentry_2b": {
+      "public": 0.9411,
+      "twins": 0.7336,
+      "mean": 0.8373
+    },
+    "scamsentry_2b_run2": {
+      "public": 0.9988,
+      "twins": 0.8763,
+      "mean": 0.9376
+    }
+  },
+  "selected": "scamsentry_2b_run2",
+  "beats_base_on_validation": true
+}

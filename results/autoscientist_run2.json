@@ -11,5 +11,7 @@
     "batch_size": 8,
     "lora_r": 16,
     "lora_alpha": 32
-  }
+  },
+  "status": "succeeded",
+  "best_win_rate": 0.1754
 }

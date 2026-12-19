@@ -17,11 +17,25 @@ scammers **do**: ask for a code, a payment, screen access or secrecy.
 
 ## Results
 
-See [results/REPORT.md](results/REPORT.md). It is generated from saved result files, and any model that has not been
-evaluated is marked "not run yet".
+| Test | Original Qwen3.5-2B | ScamSentry |
+|---|---|---|
+| Real YouTube scam calls caught | 11 of 20 | **18 of 20** |
+| Held-out calls: scams caught | 135 of 152 | **152 of 152** |
+| Held-out calls: genuine calls wrongly flagged | 7 of 196 | **2 of 196** |
+| Unseen source: scams caught | 58 of 62 | **62 of 62** |
+| Unseen source: genuine calls wrongly flagged | **24 of 400** | 95 of 400 |
+| Scam twins: caught / wrongly flagged | **11 of 11 / 4 of 11** | 10 of 11 / 7 of 11 |
+| Harder twins: caught / wrongly flagged | 10 of 12 / **1 of 12** | **11 of 12** / 2 of 12 |
 
-**Status:** the first training run barely changed the model's scam detection. A second, stronger run is in progress, and its
-results will be added whether or not they are better.
+**The trade-off:** training made the model catch more scams and warn sooner, but it raises more false alarms on unfamiliar
+genuine calls. In the unseen source, 94 of its 95 false alarms are wrong-number calls. On the small scam-twin tests it
+separates scam from genuine calls less well than the original model, even at equal false-alarm rates.
+
+We trained twice. The first run barely changed the model. The second, stronger run was chosen by a rule that uses validation
+data only (`src/select_run.py`). Full tables are in [results/REPORT.md](results/REPORT.md), and the comparison at equal
+false-alarm rates is in [results/OPERATING_POINTS.md](results/OPERATING_POINTS.md).
+
+Model: [aniket4282/scamsentry-qwen3.5-2b](https://huggingface.co/aniket4282/scamsentry-qwen3.5-2b)
 
 ## Setup
 
@@ -38,7 +52,7 @@ A GPU with 6 GB of memory is enough for evaluation with `--batch-size 4`. Run ev
 ```bash
 python src/baseline_tfidf.py
 python src/eval_llm.py --name base_qwen3.5_2b --batch-size 4
-python src/eval_llm.py --name scamsentry_2b --adapter PATH_OR_HUB_ID --batch-size 4
+python src/eval_llm.py --name scamsentry_2b_run2 --adapter PATH_OR_HUB_ID --batch-size 4
 python src/report.py
 ```
 
@@ -46,7 +60,7 @@ Scores are saved after each test set, so an interrupted evaluation resumes. Dele
 
 ## Run the demo
 
-Use the `threshold` value from `results/scamsentry_2b.json`.
+Use the `threshold` value from `results/scamsentry_2b_run2.json`.
 
 ```bash
 # Linux and macOS
@@ -82,6 +96,9 @@ python src/launch_training.py fetch           # waits, then downloads the weight
 python src/convert_adapter.py checkpoints/scamsentry checkpoints/scamsentry_text
 python src/check_adapter.py checkpoints/scamsentry_text
 ```
+
+These commands reproduce run 1. For the released run 2, add `--run 2` to both `launch_training.py` commands and use the
+folders `checkpoints/scamsentry_run2` and `checkpoints/scamsentry_run2_text`.
 
 The last two steps matter. AutoScientist names the layers for the image-and-text model, and loading them into the
 text-only model leaves every trained layer at zero with only a warning. `check_adapter.py` fails if that happens.

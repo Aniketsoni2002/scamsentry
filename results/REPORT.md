@@ -12,7 +12,7 @@ A scam counts as caught if any caller turn raises an alarm. A genuine call count
 | TF-IDF, with scam twins | 7 of 11 | 5 of 11 | 0.54 | 0.81 | 1.9 |
 | Qwen3.5-2B, untouched | 11 of 11 | 4 of 11 | 0.75 | 1.00 | 2.1 |
 | ScamSentry, run 1 (gentle) | 11 of 11 | 4 of 11 | 0.77 | 1.00 | 2.2 |
-| ScamSentry, run 2 (stronger) | not run yet | | | | |
+| ScamSentry, run 2 (stronger) | 10 of 11 | 7 of 11 | 0.73 | 1.00 | 1.5 |
 
 ## Harder scam twins (hand-written, second set)
 
@@ -22,7 +22,7 @@ A scam counts as caught if any caller turn raises an alarm. A genuine call count
 | TF-IDF, with scam twins | 8 of 12 | 3 of 12 | 0.89 | 0.88 | 1.8 |
 | Qwen3.5-2B, untouched | 10 of 12 | 1 of 12 | 0.92 | 0.99 | 1.9 |
 | ScamSentry, run 1 (gentle) | 10 of 12 | 1 of 12 | 0.93 | 0.99 | 1.8 |
-| ScamSentry, run 2 (stronger) | not run yet | | | | |
+| ScamSentry, run 2 (stronger) | 11 of 12 | 2 of 12 | 0.92 | 0.99 | 1.5 |
 
 ## Real YouTube scam calls (scams only)
 
@@ -32,7 +32,7 @@ A scam counts as caught if any caller turn raises an alarm. A genuine call count
 | TF-IDF, with scam twins | 16 of 20 | n/a | n/a | n/a | 1.8 |
 | Qwen3.5-2B, untouched | 11 of 20 | n/a | n/a | n/a | 8.6 |
 | ScamSentry, run 1 (gentle) | 13 of 20 | n/a | n/a | n/a | 8.7 |
-| ScamSentry, run 2 (stronger) | not run yet | | | | |
+| ScamSentry, run 2 (stronger) | 18 of 20 | n/a | n/a | n/a | 6.5 |
 
 ## Unseen synthetic source
 
@@ -42,7 +42,7 @@ A scam counts as caught if any caller turn raises an alarm. A genuine call count
 | TF-IDF, with scam twins | 62 of 62 | 137 of 400 | 1.00 | 1.00 | 1.0 |
 | Qwen3.5-2B, untouched | 58 of 62 | 24 of 400 | 0.95 | 0.98 | 3.9 |
 | ScamSentry, run 1 (gentle) | 57 of 62 | 22 of 400 | 0.94 | 0.98 | 4.4 |
-| ScamSentry, run 2 (stronger) | not run yet | | | | |
+| ScamSentry, run 2 (stronger) | 62 of 62 | 95 of 400 | 0.99 | 1.00 | 1.3 |
 
 ## Held-out calls from the training sources
 
@@ -52,4 +52,4 @@ A scam counts as caught if any caller turn raises an alarm. A genuine call count
 | TF-IDF, with scam twins | 152 of 152 | 2 of 196 | 1.00 | 1.00 | 1.0 |
 | Qwen3.5-2B, untouched | 135 of 152 | 7 of 196 | 0.96 | 0.98 | 3.3 |
 | ScamSentry, run 1 (gentle) | 133 of 152 | 11 of 196 | 0.96 | 0.98 | 3.5 |
-| ScamSentry, run 2 (stronger) | not run yet | | | | |
+| ScamSentry, run 2 (stronger) | 152 of 152 | 2 of 196 | 1.00 | 1.00 | 1.3 |
