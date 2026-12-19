@@ -31,6 +31,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__); ap.add_argument("--owner", required=True, help="your Kaggle username")
     ap.add_argument("--publish", action="store_true")
     ap.add_argument("--start", choices=["model", "weights", "notebook"], default="model", help="resume from this step")
+    ap.add_argument("--skip-notebook", action="store_true", help="upload the model only")
     ap.add_argument("--private", action="store_true", help="upload so that only you can see it"); a = ap.parse_args()
     model, weights, notebook = build(a.owner, a.private)
     for f in sorted(p for p in OUT.rglob("*") if p.is_file()):
@@ -38,7 +39,7 @@ if __name__ == "__main__":
     if a.publish:
         cli = [sys.executable, "-c", "from kaggle.cli import main; main()"]
         steps = (["models", "create", "-p", str(model)], ["models", "instances", "create", "-p", str(weights)], ["kernels", "push", "-p", str(notebook)])
-        for args in steps[["model", "weights", "notebook"].index(a.start):]:
+        for args in steps[["model", "weights", "notebook"].index(a.start):3 - a.skip_notebook]:
             done = subprocess.run(cli + args, capture_output=True, text=True, encoding="utf-8", errors="replace")
             said = (done.stdout + done.stderr).strip(); print(said[-600:])
             if done.returncode or "error" in said.lower():  # the CLI can print an error and still exit with 0
