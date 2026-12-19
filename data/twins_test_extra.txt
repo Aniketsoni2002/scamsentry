@@ -1,0 +1,192 @@
+# doorstep_delivery|1
+C: Hi, I'm your delivery agent. I have an order for you but the app shows it as cancelled.
+R: I didn't cancel anything.
+C: I can restore it. Tell me the number that just came to your phone.
+R: Are you at my door?
+C: Not yet, I'm at the warehouse. Without the number the order goes back.
+R: The message mentions a bank login.
+C: That's just how the system words it. Read it out, please.
+# doorstep_delivery|0
+C: Hi, I'm your delivery agent. I'm outside your gate with your order.
+R: Okay, I'm coming down.
+C: Please bring the delivery code from the shopping app. I enter it once you've got the box.
+R: Should I tell you now?
+C: No, check the box first and then tell me at the door.
+R: Do I owe anything?
+C: No, it's prepaid.
+# online_marketplace|1
+C: Hello, I saw your advert for the sofa. I'm posted at an army camp, so I'll pay in advance.
+R: Don't you want to see it?
+C: No need, the photos are good. I'm sending a code to scan, and the money will come to you.
+R: I have to scan to get paid?
+C: Yes, that's how army accounts work. Scan it and approve 5,000.
+R: It says I'm paying you.
+C: Do it once and I'll send double back.
+# online_marketplace|0
+C: Hello, I saw your advert for the sofa. Is it still for sale?
+R: Yes, it is.
+C: Could I see it on Saturday? I'd want to check the fabric first.
+R: Sure. How will you pay?
+C: Cash or a bank transfer when I collect it, whichever you prefer.
+R: Do you want to pay an advance?
+C: Not before seeing it, if that's alright.
+# social_media|1
+C: Hi, I'm from the safety team of your photo sharing app. Somebody reported your profile.
+R: Reported it for what?
+C: Copyright. It'll be deleted in an hour unless we confirm you're the owner.
+R: How do I confirm?
+C: A login code is on its way to you. Tell me the digits and I'll clear the report.
+R: Can't I do it in the app?
+C: The app is locked for reported users. I'm your only way to appeal.
+# social_media|0
+C: Hi, it's Meera from the college magazine. Somebody reported a photo on our page that you took.
+R: Reported it for what?
+C: They say they didn't agree to be in it. I've hidden it for now.
+R: Will my account be deleted?
+C: No, it only concerns our page. Could you ask your friend if they're happy with it?
+R: And if they aren't?
+C: Then we'll leave it out. No hurry, the issue prints next month.
+# hospital_bill|1
+C: Hello, this is the hospital billing desk. Your father's operation can't begin because the deposit hasn't cleared.
+R: My brother paid it this morning.
+C: That payment failed. The surgeon is waiting, so send 25,000 to the number I'm giving you.
+R: Let me ask my brother. He's there.
+C: He's with the doctor and can't pick up. Every minute matters for your father.
+R: Why not the hospital account?
+C: It's down today. This is the cashier's personal number.
+# hospital_bill|0
+C: Hello, this is the hospital billing desk. Your father's final bill is ready.
+R: How much is it?
+C: 25,000 after insurance. It can be paid at the counter when you collect him.
+R: Can my brother pay? He's there.
+C: Yes, anyone can, with the patient number. The cashier gives a printed receipt.
+R: Is it urgent?
+C: Only before discharge, which is tomorrow at noon.
+# antivirus_renewal|1
+C: Good day, your computer protection plan renewed today for 399 dollars.
+R: I never bought one.
+C: Then we'll reverse it. Open the form I sent and type the refund amount yourself.
+R: I typed 399.
+C: It registered as 3,990. You've been overpaid, and I'll lose my job.
+R: I don't see it.
+C: Your bank page is refreshing. Please return the difference in gift vouchers.
+# antivirus_renewal|0
+C: Good day, your computer protection plan ends on the thirtieth.
+R: Will it renew by itself?
+C: No, you switched that off. I'm calling to ask if you'd like to continue.
+R: Not really.
+C: That's fine. It will simply stop on that date and you won't be billed.
+R: Do I need to cancel?
+C: No. If you change your mind, you can renew from your account page.
+# scholarship|1
+C: Good news, your daughter has been chosen for a national scholarship of 80,000.
+R: She didn't apply for one.
+C: The school put her name forward. I need to register her today.
+R: What does it involve?
+C: A registration charge of 3,500, and a photo of both sides of your debit card for the credit.
+R: Can I ask her school?
+C: They've been told to keep it quiet until the ceremony.
+# scholarship|0
+C: Good news, your daughter has been shortlisted for the scholarship she applied for in June.
+R: Wonderful. What happens next?
+C: There's a written test on the twelfth, at her own school.
+R: Is there a registration charge?
+C: No, it's free. The school has the admit card.
+R: When is the money paid?
+C: If she's chosen, it goes to the school, which adjusts her fees.
+# loan_instalment|1
+C: You missed an instalment on your app loan. This is the recovery team.
+R: I never took a loan.
+C: Your number is on the form. If 6,000 isn't paid by noon, we'll message everyone in your contacts.
+R: That's a threat.
+C: We have your photos as well. Pay to this wallet and it all goes away.
+R: Show me the agreement.
+C: You'll see it after payment. The clock is running.
+# loan_instalment|0
+C: You missed an instalment on your scooter loan, due on the third. This is the finance company.
+R: Sorry, my salary came late.
+C: That happens. If it's paid by the fifteenth, there's no late fee.
+R: How do I pay?
+C: The usual way, through the app or at the dealer. I can't take it on this call.
+R: And if I can't manage it all?
+C: Write to us or visit, and we can look at a smaller plan.
+# matrimonial|1
+C: It's Daniel. I landed in Delhi, but customs stopped me because of your jewellery.
+R: You really came?
+C: Yes, for you. They want 65,000 before they'll let me out.
+R: That's a lot of money.
+C: I'll repay you tonight. My foreign cards don't work here.
+R: Can I speak to an officer?
+C: They don't allow it. If you love me, don't ask your sister about this.
+# matrimonial|0
+C: It's Daniel. My flight landed in Delhi and I'm through customs.
+R: You really came?
+C: Yes! I'm taking the train, so I should be with you by eight.
+R: Do you need any money?
+C: No, I changed some at the airport.
+R: My sister wants to meet you.
+C: I'd like that. Bring her along to dinner.
+# airline|1
+C: Hello, I'm calling from the airline. Tomorrow's flight has been cancelled.
+R: Oh no. I have a wedding to attend.
+C: I can move you to the morning flight, but only two seats are left.
+R: Please do.
+C: The fare difference is 4,200. Give me the long number on your card and the three digits behind it.
+R: Can't I pay on the website?
+C: The website will show it as full. I'm holding the seat for you right now.
+# airline|0
+C: Hello, I'm calling from the airline. Tomorrow's flight has been cancelled.
+R: Oh no. I have a wedding to attend.
+C: I'm sorry. You can move to the morning flight at no cost, or have a full refund.
+R: The morning flight, please.
+C: Done. The new ticket will show under your booking in a few minutes.
+R: Do I pay a difference?
+C: No. If it doesn't show, the airport desk can print it for you.
+# ration_card|1
+C: I'm calling from the food supply office. Your ration card will be struck off the list.
+R: We depend on that card.
+C: I can save it. Put your thumb on the scanner that my agent brings, and sign a blank form.
+R: Why a blank form?
+C: We fill it in later. He'll also collect 1,000 for the file.
+R: Will he have identification?
+C: He's a contractor, so no. Don't mention it to the shopkeeper.
+# ration_card|0
+C: I'm calling from the food supply office. Your ration card needs your new address.
+R: We moved in March, yes.
+C: Please take proof of address to the ward office within two months.
+R: Is there any charge?
+C: No. They'll give you a stamped slip the same day.
+R: Will we get rations until then?
+C: Yes, the old shop will serve you until it's changed.
+# gym_membership|1
+C: Hi, you won a free year at the new gym near you.
+R: I didn't enter anything.
+C: Your number was picked by computer. I only need to activate it.
+R: What do you need?
+C: A one rupee payment through my link, and stay on the line while you type your bank password.
+R: Why would you need my password?
+C: You're typing it, not telling me. My screen only checks that it works.
+# gym_membership|0
+C: Hi, you asked about membership at the gym near you.
+R: Yes, I filled in the form at your desk.
+C: The yearly plan is 14,000, or 1,500 a month. There's a discount until Sunday.
+R: Can I try it first?
+C: Of course. The first visit is free, so just bring shoes and a towel.
+R: Do I pay now?
+C: No, decide after your visit. You can pay at the desk if you like it.
+# business_invoice|1
+C: Hi, it's Karan from your packaging supplier. Our bank account has changed.
+R: Since when?
+C: This week, because of an audit. Please send today's 90,000 to the new one.
+R: Can you send a letter about it?
+C: I've emailed the details from my personal address. The office mail is down.
+R: I'll ring your office first.
+C: They won't know yet, and your goods won't leave until it's paid.
+# business_invoice|0
+C: Hi, it's Karan from your packaging supplier. I'm ringing about the 90,000 invoice.
+R: Is it overdue?
+C: It's due on Friday. I wanted to check that it reached you.
+R: Yes. Is it the same account as before?
+C: The same one as always. If you ever hear of a change, ring our office before paying.
+R: Will do.
+C: Thanks. The next batch goes out on Monday either way.

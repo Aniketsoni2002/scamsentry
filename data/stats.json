@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "near_duplicate_cosine": 0.6,
+  "dropped_from_unseen": 1138,
+  "splits": {
+    "test_seen_sources": {
+      "calls": 348,
+      "scam_calls": 152,
+      "rows": 2031
+    },
+    "train": {
+      "calls": 2528,
+      "scam_calls": 1279,
+      "rows": 7567
+    },
+    "val": {
+      "calls": 323,
+      "scam_calls": 168,
+      "rows": 2074
+    },
+    "test_unseen_source": {
+      "calls": 462,
+      "scam_calls": 62,
+      "rows": 3033
+    },
+    "test_real_youtube": {
+      "calls": 20,
+      "scam_calls": 20,
+      "rows": 288
+    }
+  }
+}

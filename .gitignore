@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+checkpoints/
+*.safetensors
+*.tgz
+*.tar.gz
+*_scores.json
+data/trained_on.jsonl
+data/adaption_invent_raw.jsonl

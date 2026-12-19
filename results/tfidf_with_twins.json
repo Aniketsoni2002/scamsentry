@@ -1,0 +1,136 @@
+{
+  "model": "tfidf_with_twins",
+  "tests": {
+    "test_twins": {
+      "calls": 22,
+      "scam_calls": 11,
+      "threshold": 0.5212315109833577,
+      "at_25pct": {
+        "recall": 0.36363636363636365,
+        "f1": 0.4444444444444444,
+        "auc": 0.5371900826446281
+      },
+      "at_50pct": {
+        "recall": 0.45454545454545453,
+        "f1": 0.5,
+        "auc": 0.5371900826446281
+      },
+      "at_75pct": {
+        "recall": 0.5454545454545454,
+        "f1": 0.5714285714285714,
+        "auc": 0.6694214876033058
+      },
+      "at_100pct": {
+        "recall": 0.5454545454545454,
+        "f1": 0.631578947368421,
+        "auc": 0.8099173553719008
+      },
+      "ever_alarmed_recall": 0.6363636363636364,
+      "mean_caller_turns_to_alarm": 1.8571428571428572,
+      "false_alarm_rate": 0.45454545454545453
+    },
+    "test_twins_extra": {
+      "calls": 24,
+      "scam_calls": 12,
+      "threshold": 0.5212315109833577,
+      "at_25pct": {
+        "recall": 0.3333333333333333,
+        "f1": 0.42105263157894735,
+        "auc": 0.6145833333333334
+      },
+      "at_50pct": {
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "auc": 0.888888888888889
+      },
+      "at_75pct": {
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "auc": 0.8541666666666667
+      },
+      "at_100pct": {
+        "recall": 0.6666666666666666,
+        "f1": 0.8,
+        "auc": 0.8819444444444444
+      },
+      "ever_alarmed_recall": 0.6666666666666666,
+      "mean_caller_turns_to_alarm": 1.75,
+      "false_alarm_rate": 0.25
+    },
+    "test_real_youtube": {
+      "calls": 20,
+      "scam_calls": 20,
+      "threshold": 0.5212315109833577,
+      "at_25pct": {
+        "recall": 0.6
+      },
+      "at_50pct": {
+        "recall": 0.55
+      },
+      "at_75pct": {
+        "recall": 0.6
+      },
+      "at_100pct": {
+        "recall": 0.6
+      },
+      "ever_alarmed_recall": 0.8,
+      "mean_caller_turns_to_alarm": 1.8125
+    },
+    "test_unseen_source": {
+      "calls": 462,
+      "scam_calls": 62,
+      "threshold": 0.5212315109833577,
+      "at_25pct": {
+        "recall": 1.0,
+        "f1": 0.5535714285714286,
+        "auc": 0.9992741935483871
+      },
+      "at_50pct": {
+        "recall": 1.0,
+        "f1": 0.512396694214876,
+        "auc": 0.9988306451612904
+      },
+      "at_75pct": {
+        "recall": 1.0,
+        "f1": 0.5511111111111111,
+        "auc": 0.9997983870967743
+      },
+      "at_100pct": {
+        "recall": 1.0,
+        "f1": 0.7209302325581395,
+        "auc": 1.0
+      },
+      "ever_alarmed_recall": 1.0,
+      "mean_caller_turns_to_alarm": 1.0,
+      "false_alarm_rate": 0.3425
+    },
+    "test_seen_sources": {
+      "calls": 348,
+      "scam_calls": 152,
+      "threshold": 0.5212315109833577,
+      "at_25pct": {
+        "recall": 1.0,
+        "f1": 0.9934640522875817,
+        "auc": 1.0
+      },
+      "at_50pct": {
+        "recall": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "at_75pct": {
+        "recall": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "at_100pct": {
+        "recall": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "ever_alarmed_recall": 1.0,
+      "mean_caller_turns_to_alarm": 1.006578947368421,
+      "false_alarm_rate": 0.01020408163265306
+    }
+  }
+}

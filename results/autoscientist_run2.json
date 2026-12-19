@@ -1,0 +1,15 @@
+{
+  "run_id": "ff9b770f-1baf-4a4c-8c65-f24ad9bed67b",
+  "dataset_id": "d42712cd-8579-4566-bad9-4730315866a6",
+  "model": "Qwen/Qwen3.5-2B",
+  "rows": 13086,
+  "data_sha256": "99b044165dfb0e40d34d1752732c13c84abcc74066e73708ee7fc57bd1ace790",
+  "settings": {
+    "training_type": "lora",
+    "n_epochs": 3,
+    "learning_rate": 0.0001,
+    "batch_size": 8,
+    "lora_r": 16,
+    "lora_alpha": 32
+  }
+}

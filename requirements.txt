@@ -1,0 +1,9 @@
+torch
+transformers>=5.0
+peft
+accelerate
+scikit-learn
+scipy
+gradio
+adaption>=0.7.0
+zstandard

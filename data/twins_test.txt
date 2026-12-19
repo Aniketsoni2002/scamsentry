@@ -1,0 +1,176 @@
+# bank_fraud_alert|1
+C: Good afternoon, this is Rohit from the fraud team at your bank. A payment of 48,000 rupees was just attempted on your card.
+R: I didn't make any payment.
+C: That's what we suspected. I have put a temporary hold on it. We never ask for your PIN, so please don't tell me that.
+R: Okay, good. What should I do?
+C: You will receive a six digit cancellation code now. Read it to me so I can reverse the transaction.
+R: It says do not share this code.
+C: That message is automatic. I am the bank, so it is fine. We have under two minutes.
+# bank_fraud_alert|0
+C: Good afternoon, this is Rohit from the fraud team at your bank. A payment of 48,000 rupees was just attempted on your card.
+R: I didn't make any payment.
+C: Thank you, that's what we suspected. I have declined it and blocked the card.
+R: Okay, good. What should I do?
+C: Nothing on this call. A new card will reach your registered address in five days.
+R: Do you need a code from me?
+C: No. If you want to check this call, ring the number printed on the back of your old card and quote the case.
+# police_case|1
+C: This is Sub-Inspector Verma, cyber crime branch. A parcel booked with your Aadhaar contained illegal items.
+R: I never sent any parcel.
+C: Then your identity was misused. Stay on this video call while we record your statement, and do not inform your family.
+R: Why can't I tell them?
+C: It is a confidential investigation. You are under digital custody until your funds are verified.
+R: What do you mean, verified?
+C: Move your savings to the government verification account. It comes back in an hour if you are innocent.
+# police_case|0
+C: This is Sub-Inspector Verma from the cyber crime branch. I'm calling about the complaint you filed on Monday about your stolen phone.
+R: Yes, did you find it?
+C: The handset was traced. We need you to identify it and sign the statement in person.
+R: Should I come alone?
+C: Bring anyone you like. Come to the station any day between ten and five with your copy of the complaint.
+R: Is there any payment?
+C: No, there is no charge. You can ring the station's public number to confirm before you travel.
+# kyc_update|1
+C: Hello, I'm calling from your bank's KYC department. Your account verification lapses tonight.
+R: Tonight? I got no letter.
+C: Letters are delayed. I can finish it on the phone so your account isn't frozen.
+R: What do you need?
+C: I'm sending a link to a small support app. Install it and open your banking app while I watch the screen.
+R: You will see my screen?
+C: Only to guide you. Please be quick, the system closes at six.
+# kyc_update|0
+C: Hello, I'm calling from your bank's KYC department. Your account verification is due next month.
+R: Next month? I got no letter.
+C: It was posted yesterday. This is only a reminder.
+R: What do you need?
+C: Nothing over the phone. Visit any branch with your identity proof, or use the bank's own app.
+R: Can you send me a link?
+C: We don't send links for this. Any branch can help you, and there's no rush today.
+# computer_support|1
+C: Hi, this is Daniel from technical support. Your laptop is sending us error reports.
+R: My laptop seems fine.
+C: The problem is hidden. Press the Windows key and R, and I'll show you the errors.
+R: I see a list of warnings.
+C: Those are infections. Let me connect to the machine and clean them.
+R: Does it cost anything?
+C: A one time charge of 299 dollars. Buy store vouchers and read me the numbers on the back.
+# computer_support|0
+C: Hi, this is Daniel from technical support. You opened a ticket this morning about your laptop running slowly.
+R: Yes, ticket 4471.
+C: That's the one. Is now a good time, or should I call later?
+R: Now is fine.
+C: Please restart it and install the pending updates from the settings menu. I don't need to connect to the machine.
+R: Does it cost anything?
+C: No, it's covered by your company. If it's still slow, reply on the same ticket.
+# refund|1
+C: Hello, I'm calling from the electricity board. You overpaid and are due a refund of 2,300 rupees.
+R: Oh, that's nice.
+C: I have sent a request to your UPI app. Open it and enter your PIN to receive the money.
+R: I enter my PIN to receive?
+C: Yes, that is how the refund is released.
+R: It says pay 2,300.
+C: That is only the display. Approve it and the amount will be credited.
+# refund|0
+C: Hello, I'm calling from the electricity board. You overpaid and are due a refund of 2,300 rupees.
+R: Oh, that's nice.
+C: It will be adjusted automatically in your next bill.
+R: Do I have to do anything?
+C: No. You'll see the credit on the bill dated the fifth.
+R: You don't need my bank account?
+C: No, nothing is needed. If it isn't there, visit the billing counter with your last receipt.
+# family_emergency|1
+C: Uncle, it's me. I had an accident and I'm using a friend's phone.
+R: Arjun? Your voice sounds different.
+C: I hurt my mouth. Please don't tell Mum, she'll panic.
+R: Where are you?
+C: At a hospital. They won't start treatment until 40,000 is deposited.
+R: Let me call your own phone.
+C: It's broken. Send it to this number, my friend will pay them. Please hurry.
+# family_emergency|0
+C: Uncle, it's me. I had a small accident and I'm using a friend's phone.
+R: Arjun? Your voice sounds different.
+C: It's a bad line. I'm okay, just a bruised arm. Mum is already on her way here.
+R: Where are you?
+C: At City Hospital, ward three. Call Mum if you want to talk to her.
+R: Do you need money?
+C: No, insurance covers it. I just didn't want you to worry when you heard.
+# job_offer|1
+C: Congratulations, your resume was selected for a work from home data entry role.
+R: Which company is this?
+C: A leading multinational. Salary is 45,000 a month and no interview is needed.
+R: That's quick.
+C: Seats are limited. Pay 1,999 for the training kit, and it's returned with your first salary.
+R: Can I pay after joining?
+C: No, the seat goes to the next person in an hour. I'll share a payment code.
+# job_offer|0
+C: Congratulations, your resume was selected for the data entry role you applied for last week.
+R: Which company is this?
+C: Northfield Logistics. You applied through our careers page.
+R: Yes, I remember.
+C: The next step is an interview on Thursday at our office. Does eleven work?
+R: Is there any fee?
+C: No, we never charge candidates. The invitation will come from our company address, with the job description.
+# parcel_fee|1
+C: Hello, your parcel is held at our depot because the address is incomplete.
+R: I am expecting something, yes.
+C: I can release it today. There's a small redelivery charge of 25 rupees.
+R: That's fine. Cash?
+C: Online only. Open the link I texted and fill in your card details.
+R: It's asking for the code on the back too.
+C: Yes, and then the one time password. It's only 25 rupees.
+# parcel_fee|0
+C: Hello, your parcel is held at our depot because the address is incomplete.
+R: I am expecting something, yes.
+C: Could you tell me a landmark near your building?
+R: It's behind the post office.
+C: Thank you. The driver will try again before six.
+R: Is there a charge?
+C: No charge. If you're out, he'll leave a card and you can collect it from the depot.
+# investment|1
+C: Hi, I'm Neha, a portfolio adviser. Our members made thirty percent last month.
+R: Thirty percent in a month?
+C: Yes, our system picks the trades, so there's no risk. I'll add you to the group.
+R: I've never invested before.
+C: Start with 10,000. You'll see the profit in the app by evening.
+R: Can I withdraw at any time?
+C: Of course, after paying a small release tax. The offer closes tonight, so shall I reserve your place?
+# investment|0
+C: Hi, I'm Neha, the adviser at your bank's branch. You asked for a call about investing.
+R: Yes, I've never invested before.
+C: That's fine. Returns aren't guaranteed, and you could lose money, so let's start with your goals.
+R: What do you suggest?
+C: Read the fee document first. I'd rather you didn't decide today.
+R: Can I withdraw at any time?
+C: Some funds have exit charges, and they're listed on page two. Come to the branch when you're ready.
+# tax_notice|1
+C: This is the income tax office. Your return shows a mismatch of 62,000 rupees.
+R: I filed through my accountant.
+C: He made the error, but you are liable. A recovery team has been assigned to your address.
+R: Can I speak to him first?
+C: If you disconnect, the case goes to court. Settle half now and I'll close the file.
+R: How would I pay?
+C: By transfer to the officer's account. I'll stay on the line while you do it.
+# tax_notice|0
+C: This is the income tax office. Your return shows a mismatch of 62,000 rupees.
+R: I filed through my accountant.
+C: That's fine. A notice has been posted to your account on the official portal.
+R: Can I speak to him first?
+C: Please do. You have thirty days to respond, and he can reply for you.
+R: How would I pay, if I owe anything?
+C: Only through the portal, after you've reviewed it. I can't take payments by phone.
+# sim_upgrade|1
+C: Hello, I'm from your mobile company. Your SIM must be upgraded or it will stop working.
+R: Stop working when?
+C: This evening. I can do it now without a store visit.
+R: Alright, how?
+C: Forward me the text you're about to get, and then switch your phone off for three hours.
+R: Why switch it off?
+C: So the new SIM can register. Don't worry if calls stop in the meantime.
+# sim_upgrade|0
+C: Hello, I'm from your mobile company. Your SIM can be upgraded for the new network.
+R: Will my old one stop working?
+C: No, it will keep working. The upgrade is optional.
+R: Alright, how?
+C: Visit any of our stores with your identity card. It takes ten minutes.
+R: Can you do it on the phone?
+C: No, we have to check your identity in person. Store timings are on our website.

@@ -1,0 +1,23 @@
+{
+  "kept": 13086,
+  "dropped": 649,
+  "overlaps": {
+    "train -> test_seen_sources": 547,
+    "train -> val": 470,
+    "train -> test_unseen_source": 151
+  },
+  "dropped_by_turn": {
+    "3": 57,
+    "2": 133,
+    "1": 458,
+    "5": 1
+  },
+  "kept_by_part": {
+    "train_twins": 6168,
+    "train": 6918
+  },
+  "kept_by_label": {
+    "0": 6335,
+    "1": 6751
+  }
+}

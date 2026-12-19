@@ -1,0 +1,9 @@
+{
+  "run_id": "f99d9da1-2e90-4910-9973-d53933e13a4e",
+  "dataset_id": "d42712cd-8579-4566-bad9-4730315866a6",
+  "model": "Qwen/Qwen3.5-2B",
+  "rows": 13086,
+  "data_sha256": "99b044165dfb0e40d34d1752732c13c84abcc74066e73708ee7fc57bd1ace790",
+  "status": "succeeded",
+  "best_win_rate": 0.3586
+}
