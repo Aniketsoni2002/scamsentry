@@ -35,12 +35,13 @@ def build_prompt(turns):
 @torch.inference_mode()
 def explain(prompt, verdict):
     """Let the model finish its own JSON after the verdict decided by the threshold."""
-    start = render(tok, prompt) + verdict + '"'
+    # Include the comma: the tokenizer joins it to the quote, so stopping before it makes the model skip it.
+    start = render(tok, prompt) + verdict + '",'
     x = tok(start, return_tensors="pt", add_special_tokens=False).to(model.device)
     y = model.generate(**x, max_new_tokens=96, do_sample=False, pad_token_id=tok.pad_token_id)
     text = tok.decode(y[0, x.input_ids.shape[1]:], skip_special_tokens=True)
     try:
-        answer, _ = json.JSONDecoder().raw_decode('{"verdict": "' + verdict + '"' + text)
+        answer, _ = json.JSONDecoder().raw_decode('{"verdict": "' + verdict + '",' + text)
         tactics = ", ".join(str(t).replace("_", " ") for t in answer.get("tactics", [])) or "none named"
         return f"**Tactics:** {tactics}\n\n**Advice:** {answer.get('advice', 'none given')}"
     except (json.JSONDecodeError, AttributeError, TypeError):
@@ -63,6 +64,8 @@ def replay(transcript):
             alarm = i
         table.append([i, round(100 * risk, 1), "ALARM" if risk >= THRESHOLD else "ok"])
         status = f"## Warning raised at turn {alarm}" if alarm else "## No warning so far"
+        if alarm and risk < THRESHOLD:
+            status += "\nThe risk has since dropped below the alarm level."
         details = explain(prompt, "SCAM" if risk >= THRESHOLD else "SAFE")
         yield chat, round(100 * risk, 1), status, details, table
 

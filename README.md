@@ -45,7 +45,8 @@ cd scamsentry
 pip install -r requirements.txt
 ```
 
-A GPU with 6 GB of memory is enough for evaluation with `--batch-size 4`. Run every command from the repository folder.
+A GPU with 6 GB of memory is enough for evaluation with `--batch-size 4`. On an RTX 4050 laptop GPU, one risk score takes
+about 95 ms (median of 40). Run every command from the repository folder.
 
 ## Evaluate
 
